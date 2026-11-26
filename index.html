@@ -8,7 +8,7 @@
 <meta name="description" content="Aerospace engineer in simulator test and integration on the Airbus A400M full-flight simulator. Projects in guidance, navigation and control, attitude dynamics and simulation." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet" />
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="Sebastián Abello · Aerospace Engineer" />
@@ -16,14 +16,14 @@
 <meta property="og:image" content="https://sebastianabelloc.github.io/assets/og-roadster.jpg" />
 <meta property="og:url" content="https://sebastianabelloc.github.io/" />
 <meta name="twitter:card" content="summary_large_image" />
-<link rel="stylesheet" href="style.css?v=14" />
+<link rel="stylesheet" href="style.css?v=15" />
 </head>
 <body>
 
 <header class="bar">
   <div class="wrap">
-    <a class="brand" href="index.html">ABELLO<b>_</b>S</a>
-    <button class="menu-btn" aria-label="Menu" aria-expanded="false"><span></span><span></span></button>
+    <a class="brand" href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="8.5"/><circle cx="18" cy="6" r="2" fill="#C67E12" stroke="none"/><path d="M3.5 15.5c4-1 9-4.5 13-9.5" stroke-dasharray="2 2"/></svg>Abello<b>GNC · SIM</b></a>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
     <nav>
       <a href="#projects">Projects</a>
       <a href="#about">About</a>
@@ -37,30 +37,56 @@
 <section class="hero">
   <canvas id="traj"></canvas>
   <div class="wrap">
-    <span class="eyebrow">Aerospace Engineer · Guidance, Navigation &amp; Control</span>
-    <h1>Sebastián<br><span class="l2">Abello</span></h1>
-    <p class="role">
-      Simulator <b>test &amp; integration</b> on the Airbus A400M full-flight simulator.
-      BSc in Aerospace Engineering, Universidad Europea de Madrid.
-      Focused on <b>GNC</b>, attitude dynamics and simulation.
-    </p>
+    <span class="eyebrow">// Guidance, Navigation &amp; Control</span>
+    <h1>Sebastián<br><span class="l2">Abello.</span></h1>
+    <p class="role">Aerospace engineer. Simulator <b>test &amp; integration</b> on the Airbus A400M, and <b>GNC and swarm simulation</b> at Svalin Industries.</p>
     <div class="cta">
-      <a class="btn primary" href="#projects">Projects</a>
+      <a class="btn primary" href="#projects">Projects <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       <a class="btn" href="cv.pdf" target="_blank" rel="noopener">CV</a>
-      <a class="btn" href="https://www.linkedin.com/in/sebastian-abello-30a642265/" target="_blank" rel="noopener">LinkedIn</a>
-      <a class="btn" href="https://github.com/sebastianabelloc" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <div class="readout">
+      <div class="ro"><div class="k">Focus</div><div class="v">GNC · Attitude dynamics</div></div>
+      <div class="ro"><div class="k">Current</div><div class="v">A400M simulator · CT Ingenieros</div></div>
+      <div class="ro"><div class="k">Partner</div><div class="v">Svalin Industries</div></div>
+      <div class="ro"><div class="k">Based</div><div class="v">Madrid, Spain</div></div>
     </div>
   </div>
 </section>
 
 <section id="projects">
   <div class="wrap">
-    <div class="sec-head reveal"><span class="tag">01</span><h2>Projects</h2><span class="rule"></span></div>
+    <div class="sec-head reveal"><span class="tag">01 / Projects</span><h2>Selected work</h2></div>
+
+    <a class="log has-media reveal" href="orca.html">
+      <div class="log-body">
+        <div class="log-h"><div><span class="idx">Svalin Industries · 2026</span><h3>ORCA: Drone Swarm Simulator</h3></div><span class="badge wip">In progress</span></div>
+        <p class="desc">Simulation environment for drone swarms. Physics core in Julia, mission director in Python and a 3D client in Unreal Engine.</p>
+        <div class="metrics">
+          <div class="m"><div class="v">6<span class="u"> DOF</span></div><div class="k">physics core</div></div>
+          <div class="m"><div class="v">2<span class="u"> %</span></div><div class="k">Dryden check</div></div>
+          <div class="m"><div class="v">61</div><div class="k">terrain tests</div></div>
+        </div>
+        <div class="log-f"><div class="stack"><span class="chip">Julia</span><span class="chip">Python</span><span class="chip">pytest</span><span class="chip">WebSocket</span></div>
+          <span class="open-cue">Read more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+      </div>
+      <div class="log-media paper" aria-hidden="true">
+        <svg viewBox="0 0 400 260" fill="none">
+          <g stroke="rgba(21,24,27,.10)"><path d="M0 65H400M0 130H400M0 195H400M100 0V260M200 0V260M300 0V260"/></g>
+          <g stroke="rgba(21,24,27,.35)" stroke-width="1">
+            <path d="M88 168L142 120L196 150L252 96L312 128L286 190L214 206L142 120"/>
+            <path d="M196 150L214 206M252 96L196 150M312 128L214 206"/>
+          </g>
+          <path d="M40 220C120 200 170 60 360 40" stroke="#C67E12" stroke-dasharray="3 5" stroke-width="1.2"/>
+          <g fill="#15181B"><circle cx="88" cy="168" r="3"/><circle cx="142" cy="120" r="3"/><circle cx="196" cy="150" r="3"/><circle cx="252" cy="96" r="3"/><circle cx="312" cy="128" r="3"/><circle cx="286" cy="190" r="3"/></g>
+          <circle cx="214" cy="206" r="4" fill="#E9A23B"/><circle cx="214" cy="206" r="11" stroke="#E9A23B" stroke-opacity=".5"/>
+        </svg>
+      </div>
+    </a>
 
     <a class="log has-media reveal" href="roadster-hop.html">
       <div class="log-body">
         <div class="log-h"><div><span class="idx">Personal project · 2026</span><h3>Roadster Hop: 6-DOF GNC Simulation</h3></div><span class="badge done">Complete</span></div>
-        <p class="desc">Simulation of the Tesla Roadster demo. The car takes off with cold-gas thrusters, does a 360° roll over a row of cars, hovers and lands softly. Dynamics, control and guidance in Python; the 3D video is made from the simulation data.</p>
+        <p class="desc">6-DOF simulation of the Tesla Roadster cold-gas hop: take-off, 360° roll, hover and soft landing.</p>
         <div class="metrics">
           <div class="m"><div class="v">6<span class="u"> DOF</span></div><div class="k">rigid body</div></div>
           <div class="m"><div class="v">360°</div><div class="k">barrel roll</div></div>
@@ -75,7 +101,7 @@
     <a class="log has-media reveal" href="https://github.com/sebastianabelloc/openLodestar" target="_blank" rel="noopener">
       <div class="log-body">
         <div class="log-h"><div><span class="idx">Open source · 2026</span><h3>openLodestar: Spacecraft Attitude Simulator</h3></div><span class="badge wip">In progress</span></div>
-        <p class="desc">Open-source spacecraft attitude simulator in Python. It models the rigid-body dynamics with quaternions and points the spacecraft with 3 reaction wheels and a PD controller. It also animates the attitude of the satellite in 3D.</p>
+        <p class="desc">Spacecraft attitude simulator in Python: quaternion dynamics, 3 reaction wheels and a PD controller.</p>
         <div class="metrics">
           <div class="m"><div class="v">49</div><div class="k">automated tests</div></div>
           <div class="m"><div class="v">3</div><div class="k">releases</div></div>
@@ -90,7 +116,7 @@
     <a class="log has-media reveal" href="sephar.html">
       <div class="log-body">
         <div class="log-h"><div><span class="idx">Thesis · 2025–26</span><h3>SEPHAR: Underwater Glider for Europa</h3></div><span class="badge done">Complete</span></div>
-        <p class="desc">Autonomous underwater glider for ocean exploration under Europa's ice. It moves by changing its buoyancy, and its pitch and roll are controlled by moving internal masses. Gains are sized from CFD, and the full 100 km mission is simulated in MATLAB for both the demonstration and the optimised depth profiles.</p>
+        <p class="desc">Underwater glider for Europa's ocean, driven by buoyancy and moving internal masses. Full mission simulated in MATLAB.</p>
         <div class="metrics">
           <div class="m"><div class="v">−8.9<span class="u"> %</span></div><div class="k">static margin</div></div>
           <div class="m"><div class="v">3.2<span class="u">×</span></div><div class="k">gain margin</div></div>
@@ -105,37 +131,33 @@
     <a class="log reveal" href="a400m-session-manager.html">
       <div class="log-body">
         <div class="log-h"><div><span class="idx">Airbus A400M · CT Ingenieros</span><h3>Simulator Session Manager</h3></div><span class="badge int">Internal</span></div>
-        <p class="desc">Internal management tool for the A400M simulator, built in Excel VBA to reduce preparation time and configuration errors.</p>
-        <div class="log-f"><div class="stack"><span class="chip">Excel</span><span class="chip">VBA</span><span class="chip">Test preparation</span></div>
+        <p class="desc">Excel VBA tool for preparing A400M simulator sessions.</p>
+        <div class="log-f"><div class="stack"><span class="chip">Excel</span><span class="chip">VBA</span></div>
           <span class="open-cue">Read more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
       </div>
     </a>
 
     <div class="others reveal">
       <h4>Other projects</h4>
-      <div class="orow"><span class="on">CubeSat with reaction wheel</span><span class="od">Real-time yaw pointing correction with IMU sensors and a reaction wheel.</span><span class="ot">SolidWorks · C++</span></div>
-      <div class="orow"><span class="on">Autonomous explorer rover</span><span class="od">Autonomous navigation with obstacle avoidance and calibrated motor control.</span><span class="ot">Python · C++</span></div>
+      <div class="orow"><span class="on">CubeSat with reaction wheel</span><span class="od">Real-time yaw pointing with an IMU and a reaction wheel.</span><span class="ot">SolidWorks · C++</span></div>
+      <div class="orow"><span class="on">Autonomous explorer rover</span><span class="od">Autonomous navigation with obstacle avoidance.</span><span class="ot">Python · C++</span></div>
     </div>
-
   </div>
 </section>
 
 <section id="about">
   <div class="wrap">
-    <div class="sec-head reveal"><span class="tag">02</span><h2>About</h2><span class="rule"></span></div>
+    <div class="sec-head reveal"><span class="tag">02 / About</span><h2>Background</h2></div>
     <div class="about-grid reveal">
       <div>
-        <p>Simulator Test &amp; Integration at <b>CT Ingenieros</b> on the Airbus A400M full-flight simulator in Getafe, since March 2026. Preparation and verification of the simulator for certification test campaigns, real-time troubleshooting during live sessions and validation of software updates against real avionics.</p>
-        <p>Final year of a BSc in Aerospace Engineering at Universidad Europea de Madrid, taught in English. Certificates from the University of Colorado Boulder in spacecraft dynamics and attitude control.</p>
-        <p>Main interest in guidance, navigation and control: rigid-body dynamics, attitude control and closed-loop simulation, written and tested in Python.</p>
+        <p>Simulator Test &amp; Integration at <b>CT Ingenieros</b> on the Airbus A400M full-flight simulator in Getafe since March 2026. Partner at <b>Svalin Industries</b>, working on GNC and simulation for ORCA.</p>
+        <p>Final year of a BSc in Aerospace Engineering at Universidad Europea de Madrid. Certificates from CU Boulder in spacecraft dynamics and attitude control.</p>
       </div>
       <div class="sys">
         <div class="sys-h">Details</div>
         <dl>
-          <div class="row"><dt>Location</dt><dd>Madrid, Spain</dd></div>
-          <div class="row"><dt>Current</dt><dd>A400M simulator · CT Ingenieros</dd></div>
           <div class="row"><dt>Focus</dt><dd class="amber">GNC · Attitude dynamics</dd></div>
-          <div class="row"><dt>Programming</dt><dd>Python · C++ · MATLAB</dd></div>
+          <div class="row"><dt>Programming</dt><dd>Python · Julia · C++ · MATLAB</dd></div>
           <div class="row"><dt>Simulation</dt><dd>OpenFOAM · ANSYS · Simulink</dd></div>
           <div class="row"><dt>Languages</dt><dd>Spanish · English (C1/C2) · Portuguese</dd></div>
           <div class="row"><dt>Citizenship</dt><dd>Spanish (EU) · Colombian</dd></div>
@@ -147,7 +169,7 @@
 
 <section id="contact">
   <div class="wrap">
-    <div class="sec-head reveal"><span class="tag">03</span><h2>Contact</h2><span class="rule"></span></div>
+    <div class="sec-head reveal"><span class="tag">03 / Contact</span><h2>Get in touch</h2></div>
     <div class="contact reveal">
       <div class="links">
         <a class="lrow" href="mailto:sebastian.abelloc@gmail.com"><span class="k">Email</span><span class="v">sebastian.abelloc@gmail.com →</span></a>
@@ -162,10 +184,10 @@
 
 <footer>
   <div class="wrap">
-    <span>© 2026 Sebastián Abello · Madrid</span>
+    <span>© 2026 Sebastián Abello</span><span>Madrid</span>
   </div>
 </footer>
 
-<script src="app.js"></script>
+<script src="app.js?v=15"></script>
 </body>
 </html>

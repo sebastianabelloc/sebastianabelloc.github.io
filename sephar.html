@@ -8,7 +8,7 @@
 <meta name="description" content="SEPHAR: flight dynamics, control and hydrodynamic design of a buoyancy-driven autonomous underwater glider for the subsurface ocean of Europa. BSc thesis, Universidad Europea de Madrid." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet" />
 <link rel="icon" href="favicon.svg" type="image/svg+xml" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content="SEPHAR: Underwater Glider for Europa" />
@@ -16,13 +16,13 @@
 <meta property="og:image" content="https://sebastianabelloc.github.io/assets/og-sephar.jpg" />
 <meta property="og:url" content="https://sebastianabelloc.github.io/sephar.html" />
 <meta name="twitter:card" content="summary_large_image" />
-<link rel="stylesheet" href="style.css?v=14" />
+<link rel="stylesheet" href="style.css?v=15" />
 </head>
 <body>
 
 <header class="bar">
   <div class="wrap">
-    <a class="brand" href="index.html">ABELLO<b>_</b>S</a>
+    <a class="brand" href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="8.5"/><circle cx="18" cy="6" r="2" fill="#C67E12" stroke="none"/><path d="M3.5 15.5c4-1 9-4.5 13-9.5" stroke-dasharray="2 2"/></svg>Abello<b>GNC · SIM</b></a>
     <a class="back-link" href="index.html#projects">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All projects
     </a>
@@ -31,7 +31,7 @@
 
 <main>
 <div class="pp wrap">
-  <span class="eyebrow">BSc thesis · 2025–26</span>
+  <span class="eyebrow">// BSc thesis · 2025–26</span>
   <span class="badge done pp-badge">Complete</span>
   <h1>SEPHAR: Underwater Glider for Europa</h1>
   <p class="pp-lead">Design, flight dynamics and control of an autonomous buoyancy-driven glider for the subsurface ocean of Europa (Jupiter). The vehicle is statically unstable in pitch by design and is flown by a cascaded controller sized from CFD results. BSc thesis in Aerospace Engineering, Universidad Europea de Madrid.</p>
@@ -87,21 +87,21 @@
       </ul>
       <p style="margin-top:16px">The outer gain is sized from the CFD moment: the worst destabilising moment at trim (2.36 N·m) sets a minimum gain of 0.93 m/rad at full mass travel, so the adopted 3.0 m/rad gives a 3.2× margin.</p>
       <div class="pp-figure">
-        <div class="pp-figure-img dark">
+        <div class="pp-figure-img paper">
           <svg class="loop" viewBox="0 0 760 250" role="img" aria-label="Cascaded pitch control loop: phase logic sets the pitch reference, the outer proportional loop gives the desired mass position, the inner PD loop drives the sliding mass, which moves the glider; pitch and mass position are fed back.">
-            <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8B95A9"/></marker></defs>
-            <g font-family="IBM Plex Mono, monospace" font-size="11" fill="#EAEEF6" text-anchor="middle">
-              <rect x="10" y="70" width="110" height="56" rx="6" fill="#111827" stroke="#2C9DA3"/><text x="65" y="95">Phase logic</text><text x="65" y="111" fill="#8B95A9">depth → θref</text>
-              <circle cx="150" cy="98" r="11" fill="none" stroke="#8B95A9"/><text x="150" y="102">Σ</text>
-              <rect x="180" y="70" width="120" height="56" rx="6" fill="#111827" stroke="#2C9DA3"/><text x="240" y="95">Outer loop</text><text x="240" y="111" fill="#8B95A9">θ → rP1,des</text>
-              <circle cx="330" cy="98" r="11" fill="none" stroke="#8B95A9"/><text x="330" y="102">Σ</text>
-              <rect x="360" y="70" width="120" height="56" rx="6" fill="#111827" stroke="#2C9DA3"/><text x="420" y="95">Inner loop</text><text x="420" y="111" fill="#8B95A9">FF + PD</text>
-              <rect x="510" y="70" width="100" height="56" rx="6" fill="#111827" stroke="#F2B45C"/><text x="560" y="95">Pitch mass</text><text x="560" y="111" fill="#8B95A9">stepper</text>
-              <rect x="640" y="70" width="110" height="56" rx="6" fill="#111827" stroke="#F2B45C"/><text x="695" y="95">Glider</text><text x="695" y="111" fill="#8B95A9">9-state model</text>
-              <rect x="640" y="170" width="110" height="50" rx="6" fill="#111827" stroke="#F2B45C"/><text x="695" y="192">Buoyancy pump</text><text x="695" y="208" fill="#8B95A9">lag τ = 60 s</text>
-              <text x="140" y="190" fill="#8B95A9" text-anchor="start">±4 kg ballast command</text>
+            <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#63696E"/></marker></defs>
+            <g font-family="IBM Plex Mono, monospace" font-size="11" fill="#15181B" text-anchor="middle">
+              <rect x="10" y="70" width="110" height="56" rx="0" fill="#FBFAF8" stroke="#15181B"/><text x="65" y="95">Phase logic</text><text x="65" y="111" fill="#63696E">depth → θref</text>
+              <circle cx="150" cy="98" r="11" fill="none" stroke="#63696E"/><text x="150" y="102">Σ</text>
+              <rect x="180" y="70" width="120" height="56" rx="0" fill="#FBFAF8" stroke="#15181B"/><text x="240" y="95">Outer loop</text><text x="240" y="111" fill="#63696E">θ → rP1,des</text>
+              <circle cx="330" cy="98" r="11" fill="none" stroke="#63696E"/><text x="330" y="102">Σ</text>
+              <rect x="360" y="70" width="120" height="56" rx="0" fill="#FBFAF8" stroke="#15181B"/><text x="420" y="95">Inner loop</text><text x="420" y="111" fill="#63696E">FF + PD</text>
+              <rect x="510" y="70" width="100" height="56" rx="0" fill="#FBFAF8" stroke="#C67E12"/><text x="560" y="95">Pitch mass</text><text x="560" y="111" fill="#63696E">stepper</text>
+              <rect x="640" y="70" width="110" height="56" rx="0" fill="#FBFAF8" stroke="#C67E12"/><text x="695" y="95">Glider</text><text x="695" y="111" fill="#63696E">9-state model</text>
+              <rect x="640" y="170" width="110" height="50" rx="0" fill="#FBFAF8" stroke="#C67E12"/><text x="695" y="192">Buoyancy pump</text><text x="695" y="208" fill="#63696E">lag τ = 60 s</text>
+              <text x="140" y="190" fill="#63696E" text-anchor="start">±4 kg ballast command</text>
             </g>
-            <g stroke="#8B95A9" stroke-width="1.3" fill="none">
+            <g stroke="#63696E" stroke-width="1.3" fill="none">
               <path d="M120 98H137" marker-end="url(#ar)"/><path d="M161 98H178" marker-end="url(#ar)"/>
               <path d="M300 98H317" marker-end="url(#ar)"/><path d="M341 98H358" marker-end="url(#ar)"/>
               <path d="M480 98H508" marker-end="url(#ar)"/><path d="M610 98H638" marker-end="url(#ar)"/>
@@ -110,7 +110,7 @@
               <path d="M65 126V195H638" marker-end="url(#ar)"/>
               <path d="M695 170V128" marker-end="url(#ar)"/>
             </g>
-            <g font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#54E0E6">
+            <g font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#C67E12">
               <text x="160" y="24">pitch θ</text><text x="345" y="166">mass position rP1</text>
             </g>
           </svg>
@@ -182,9 +182,9 @@
 </main>
 
 <footer>
-  <div class="wrap"><span>© 2026 Sebastián Abello · Madrid</span></div>
+  <div class="wrap"><span>© 2026 Sebastián Abello</span><span>Madrid</span></div>
 </footer>
 
-<script src="app.js"></script>
+<script src="app.js?v=15"></script>
 </body>
 </html>
