@@ -57,32 +57,47 @@
   if(cv){
     var ctx=cv.getContext('2d'),W,H,dpr;
     function size(){dpr=Math.min(window.devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*dpr;cv.height=H*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);}
-    function yAt(px){var t=px/W;return H*0.95-Math.pow(t,4)*H*0.85;}
+    function yAt(px){var t=Math.max(0,(px/W-0.15)/0.85);return H*0.95-Math.pow(t,4)*H*0.85;}
     var prog=0,dir=1,INK,ACC;
     function pal(){var d=root.getAttribute('data-theme')==='dark';INK=d?'236,234,230':'21,24,27';ACC=d?'233,162,59':'198,126,18';}
     pal();onTheme.push(function(){pal();if(reduce)frame();});
     var roR=document.getElementById('ro-range'),roA=document.getElementById('ro-alt'),roV=document.getElementById('ro-vel');
+    /* swarm: drifting nodes linked to their neighbours, on the right side of the hero */
+    var N=16, sw=[], T=0;
+    for(var i=0;i<N;i++){sw.push({bx:0.56+Math.random()*0.40,by:0.10+Math.random()*0.62,ax:0.012+Math.random()*0.025,ay:0.015+Math.random()*0.03,w:0.25+Math.random()*0.5,p:Math.random()*6.3});}
     function frame(){
       ctx.clearRect(0,0,W,H);
-      ctx.strokeStyle='rgba('+INK+',0.05)';ctx.lineWidth=1;
+      ctx.strokeStyle='rgba('+INK+',0.06)';ctx.lineWidth=1;
       for(var gx=0;gx<W;gx+=96){ctx.beginPath();ctx.moveTo(gx,0);ctx.lineTo(gx,H);ctx.stroke();}
+      for(var gy=0;gy<H;gy+=96){ctx.beginPath();ctx.moveTo(0,gy);ctx.lineTo(W,gy);ctx.stroke();}
+      /* swarm (hidden on narrow screens, where text covers it) */
+      if(W>760){
+        var pts=sw.map(function(n){return [ (n.bx+n.ax*Math.sin(T*n.w+n.p))*W, (n.by+n.ay*Math.cos(T*n.w*0.8+n.p))*H ];});
+        var lim=Math.min(W,H)*0.24;
+        for(var a1=0;a1<N;a1++)for(var b1=a1+1;b1<N;b1++){
+          var dx=pts[a1][0]-pts[b1][0],dy=pts[a1][1]-pts[b1][1],d=Math.sqrt(dx*dx+dy*dy);
+          if(d<lim){ctx.strokeStyle='rgba('+INK+','+(0.22*(1-d/lim)).toFixed(3)+')';ctx.beginPath();ctx.moveTo(pts[a1][0],pts[a1][1]);ctx.lineTo(pts[b1][0],pts[b1][1]);ctx.stroke();}
+        }
+        pts.forEach(function(q,k){ctx.fillStyle=k===0?'rgb('+ACC+')':'rgba('+INK+',0.55)';ctx.beginPath();ctx.arc(q[0],q[1],k===0?3.6:2.2,0,7);ctx.fill();});
+        var l=pts[0];ctx.strokeStyle='rgba('+ACC+',0.5)';ctx.beginPath();ctx.arc(l[0],l[1],10+3*Math.sin(T*2),0,7);ctx.stroke();
+      }
+      /* trajectory */
       ctx.beginPath();for(var x=0;x<=W;x+=6){var y=yAt(x);x===0?ctx.moveTo(x,y):ctx.lineTo(x,y);}
-      ctx.strokeStyle='rgba('+INK+',0.14)';ctx.lineWidth=1.4;ctx.stroke();
+      ctx.strokeStyle='rgba('+INK+',0.16)';ctx.lineWidth=1.2;ctx.setLineDash([4,6]);ctx.stroke();ctx.setLineDash([]);
       var end=W*prog;
       var grad=ctx.createLinearGradient(0,0,Math.max(end,1),0);
-      grad.addColorStop(0,'rgba('+INK+',0.10)');grad.addColorStop(1,'rgba('+INK+',0.55)');
+      grad.addColorStop(0,'rgba('+ACC+',0.05)');grad.addColorStop(1,'rgba('+ACC+',0.95)');
       ctx.beginPath();for(var x2=0;x2<=end;x2+=5){var y2=yAt(x2);x2===0?ctx.moveTo(x2,y2):ctx.lineTo(x2,y2);}
-      ctx.strokeStyle=grad;ctx.lineWidth=1.4;ctx.stroke();
+      ctx.strokeStyle=grad;ctx.lineWidth=2;ctx.stroke();
       var nx=end,ny=yAt(end);
-      var g=ctx.createRadialGradient(nx,ny,0,nx,ny,26);
-      g.addColorStop(0,'rgba(233,162,59,0.45)');g.addColorStop(1,'rgba(233,162,59,0)');
-      ctx.fillStyle=g;ctx.beginPath();ctx.arc(nx,ny,26,0,7);ctx.fill();
-      ctx.fillStyle='rgb('+ACC+')';ctx.beginPath();ctx.arc(nx,ny,3.4,0,7);ctx.fill();
+      var g=ctx.createRadialGradient(nx,ny,0,nx,ny,28);
+      g.addColorStop(0,'rgba('+ACC+',0.45)');g.addColorStop(1,'rgba('+ACC+',0)');
+      ctx.fillStyle=g;ctx.beginPath();ctx.arc(nx,ny,28,0,7);ctx.fill();
+      ctx.fillStyle='rgb('+ACC+')';ctx.beginPath();ctx.arc(nx,ny,3.6,0,7);ctx.fill();
       ctx.strokeStyle='rgba('+ACC+',0.45)';ctx.setLineDash([3,5]);
       ctx.beginPath();ctx.moveTo(nx,ny);ctx.lineTo(nx,H);ctx.stroke();ctx.setLineDash([]);
-      if(roR){roR.textContent=Math.round(prog*4280)+' km';roA.textContent=Math.round((H-ny)/H*100)+' km';roV.textContent=(0.30+prog*0.16).toFixed(2)+' m/s';}
     }
-    function loop(){prog+=dir*0.0016;if(prog>=1){prog=1;dir=-1;}if(prog<=0){prog=0;dir=1;}frame();requestAnimationFrame(loop);}
+    function loop(){T+=0.016;prog+=dir*0.0028;if(prog>=1){prog=1;dir=-1;}if(prog<=0){prog=0;dir=1;}frame();requestAnimationFrame(loop);}
     function init(){size();if(reduce){prog=1;frame();}else{loop();}}
     window.addEventListener('resize',function(){size();if(reduce)frame();});
     init();
