@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-title-es="SEPHAR: planeador submarino para Europa · Sebastián Abello">
 <head>
 <meta charset="UTF-8" />
-<script>document.documentElement.classList.add('js')</script>
+<script>(function(d){d.classList.add('js');var t,l;try{t=localStorage.getItem('theme');l=localStorage.getItem('lang');}catch(e){}if(!t)t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';if(!l)l=/^es\b/i.test(navigator.language||'')?'es':'en';d.setAttribute('data-theme',t);d.setAttribute('data-lang',l);d.lang=l;})(document.documentElement)</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>SEPHAR: Underwater Glider for Europa · Sebastián Abello</title>
 <meta name="description" content="SEPHAR: flight dynamics, control and hydrodynamic design of a buoyancy-driven autonomous underwater glider for the subsurface ocean of Europa. BSc thesis, Universidad Europea de Madrid." />
@@ -16,7 +16,7 @@
 <meta property="og:image" content="https://sebastianabelloc.github.io/assets/og-sephar.jpg" />
 <meta property="og:url" content="https://sebastianabelloc.github.io/sephar.html" />
 <meta name="twitter:card" content="summary_large_image" />
-<link rel="stylesheet" href="style.css?v=15" />
+<link rel="stylesheet" href="style.css?v=16" />
 </head>
 <body>
 
@@ -24,82 +24,83 @@
   <div class="wrap">
     <a class="brand" href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="8.5"/><circle cx="18" cy="6" r="2" fill="#C67E12" stroke="none"/><path d="M3.5 15.5c4-1 9-4.5 13-9.5" stroke-dasharray="2 2"/></svg>Abello<b>GNC · SIM</b></a>
     <a class="back-link" href="index.html#projects">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M11 6l-6 6 6 6"/></svg>All projects
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><span data-es="Todos los proyectos">All projects</span>
     </a>
+    <div class="tools"><button class="tg lang-tg" type="button" aria-label="Español / English"><span data-l="es">ES</span><i>/</i><span data-l="en">EN</span></button><button class="tg theme-tg" type="button" aria-label="Light / dark theme"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button></div>
   </div>
 </header>
 
 <main>
 <div class="pp wrap">
-  <span class="eyebrow">// BSc thesis · 2025–26</span>
-  <span class="badge done pp-badge">Complete</span>
-  <h1>SEPHAR: Underwater Glider for Europa</h1>
-  <p class="pp-lead">Design, flight dynamics and control of an autonomous buoyancy-driven glider for the subsurface ocean of Europa (Jupiter). The vehicle is statically unstable in pitch by design and is flown by a cascaded controller sized from CFD results. BSc thesis in Aerospace Engineering, Universidad Europea de Madrid.</p>
+  <span class="eyebrow" data-es="// TFG · 2025–26">// BSc thesis · 2025–26</span>
+  <span class="badge done pp-badge" data-es="Terminado">Complete</span>
+  <h1 data-es="SEPHAR: planeador submarino para Europa">SEPHAR: Underwater Glider for Europa</h1>
+  <p class="pp-lead" data-es="Diseño, dinámica de vuelo y control de un planeador autónomo propulsado por flotabilidad para el océano bajo el hielo de Europa (Júpiter). El vehículo es inestable en cabeceo por diseño y se controla con un controlador en cascada dimensionado a partir de resultados de CFD. Trabajo de Fin de Grado en Ingeniería Aeroespacial, Universidad Europea de Madrid.">Design, flight dynamics and control of an autonomous buoyancy-driven glider for the subsurface ocean of Europa (Jupiter). The vehicle is statically unstable in pitch by design and is flown by a cascaded controller sized from CFD results. BSc thesis in Aerospace Engineering, Universidad Europea de Madrid.</p>
 
   <div class="pp-figure wide">
     <div class="pp-figure-img"><img src="assets/sephar-exterior.png" alt="SEPHAR underwater glider, exterior CAD render showing hull, hydrofoils and tail" loading="lazy" /></div>
-    <div class="pp-figure-cap"><b>FIG-01</b>Exterior: CFRP Myring hull, NACA 0009 hydrofoils, 2.70 m length</div>
+    <div class="pp-figure-cap" data-es="&lt;b&gt;FIG-01&lt;/b&gt;Exterior: casco Myring de CFRP, hidroalas NACA 0009, 2,70 m de longitud"><b>FIG-01</b>Exterior: CFRP Myring hull, NACA 0009 hydrofoils, 2.70 m length</div>
   </div>
 
   <div class="pp-specs">
-    <div class="pp-spec"><div class="v">−8.9<span class="u"> %</span></div><div class="k">static margin</div></div>
-    <div class="pp-spec"><div class="v">3.2<span class="u">×</span></div><div class="k">pitch gain margin</div></div>
-    <div class="pp-spec"><div class="v">4.84</div><div class="k">max L/D (CFD)</div></div>
-    <div class="pp-spec"><div class="v">100<span class="u"> km</span></div><div class="k">design depth</div></div>
-    <div class="pp-spec"><div class="v">74.9<span class="u"> d</span></div><div class="k">6-dive mission</div></div>
+    <div class="pp-spec"><div class="v">−8.9<span class="u"> %</span></div><div class="k" data-es="margen estático">static margin</div></div>
+    <div class="pp-spec"><div class="v">3.2<span class="u">×</span></div><div class="k" data-es="margen de ganancia en cabeceo">pitch gain margin</div></div>
+    <div class="pp-spec"><div class="v">4.84</div><div class="k" data-es="L/D máx. (CFD)">max L/D (CFD)</div></div>
+    <div class="pp-spec"><div class="v">100<span class="u"> km</span></div><div class="k" data-es="profundidad de diseño">design depth</div></div>
+    <div class="pp-spec"><div class="v">74.9<span class="u"> d</span></div><div class="k" data-es="misión de 6 inmersiones">6-dive mission</div></div>
   </div>
 
   <div class="pp-body">
     <div class="pp-sec">
-      <h4>Mission</h4>
-      <p>Europa has a saltwater ocean up to about 100 km deep under its ice shell. A vehicle there has to withstand up to 174 MPa, operate without GPS or light and run for months on a single battery. The mission profile is six dives of increasing depth, from 500 m to the seafloor at 100 km.</p>
+      <h4 data-es="Misión">Mission</h4>
+      <p data-es="Europa tiene un océano de agua salada de hasta unos 100 km de profundidad bajo su capa de hielo. Un vehículo allí tiene que soportar hasta 174 MPa, operar sin GPS ni luz y funcionar durante meses con una sola batería. El perfil de misión son seis inmersiones de profundidad creciente, desde 500 m hasta el fondo a 100 km.">Europa has a saltwater ocean up to about 100 km deep under its ice shell. A vehicle there has to withstand up to 174 MPa, operate without GPS or light and run for months on a single battery. The mission profile is six dives of increasing depth, from 500 m to the seafloor at 100 km.</p>
     </div>
 
     <div class="pp-sec">
-      <h4>Vehicle and actuators</h4>
-      <p>No propellers: the glider sinks and rises by changing its buoyancy, and the hydrofoils turn that vertical motion into forward glide. Attitude is controlled with internal masses instead of control surfaces in the flow.</p>
+      <h4 data-es="Vehículo y actuadores">Vehicle and actuators</h4>
+      <p data-es="Sin hélices: el planeador baja y sube cambiando su flotabilidad, y las hidroalas convierten ese movimiento vertical en planeo hacia delante. La actitud se controla con masas internas en lugar de superficies de control en el flujo.">No propellers: the glider sinks and rises by changing its buoyancy, and the hydrofoils turn that vertical motion into forward glide. Attitude is controlled with internal masses instead of control surfaces in the flow.</p>
       <ul>
-        <li>Buoyancy engine: hydraulic pump moving oil to an external bladder, ±8.4 kg authority.</li>
-        <li>Pitch: 6.5 kg sliding mass on two lead screws driven by a stepper motor, 300 mm travel.</li>
-        <li>Roll: 4.2 kg tungsten eccentric mass rotating 360° for coordinated turns.</li>
-        <li>Heading: aft rudder, ±20°.</li>
-        <li>Near-isopycnal hull (compressibility matched to 77 % of the water) so the buoyancy authority holds down to 100 km.</li>
+        <li data-es="Motor de flotabilidad: bomba hidráulica que mueve aceite a una vejiga exterior, ±8,4 kg de autoridad.">Buoyancy engine: hydraulic pump moving oil to an external bladder, ±8.4 kg authority.</li>
+        <li data-es="Cabeceo: masa deslizante de 6,5 kg sobre dos husillos movidos por un motor paso a paso, 300 mm de recorrido.">Pitch: 6.5 kg sliding mass on two lead screws driven by a stepper motor, 300 mm travel.</li>
+        <li data-es="Alabeo: masa excéntrica de tungsteno de 4,2 kg que gira 360° para virajes coordinados.">Roll: 4.2 kg tungsten eccentric mass rotating 360° for coordinated turns.</li>
+        <li data-es="Rumbo: timón de popa, ±20°.">Heading: aft rudder, ±20°.</li>
+        <li data-es="Casco casi isopicno (compresibilidad igualada al 77 % de la del agua), para que la autoridad de flotabilidad se mantenga hasta 100 km.">Near-isopycnal hull (compressibility matched to 77 % of the water) so the buoyancy authority holds down to 100 km.</li>
       </ul>
       <div class="pp-figure">
         <div class="pp-figure-img"><img src="assets/sephar-cutaway.png" alt="SEPHAR internal layout, cutaway view showing pressure vessels, battery packs, sliding internal mass and control systems" loading="lazy" /></div>
-        <div class="pp-figure-cap"><b>FIG-02</b>Cutaway: payload bay, electronics pressure vessel, battery banks, sliding pitch mass</div>
+        <div class="pp-figure-cap" data-es="&lt;b&gt;FIG-02&lt;/b&gt;Corte: bahía de carga útil, recipiente a presión de la electrónica, baterías y masa deslizante de cabeceo"><b>FIG-02</b>Cutaway: payload bay, electronics pressure vessel, battery banks, sliding pitch mass</div>
       </div>
     </div>
 
     <div class="pp-sec">
-      <h4>Dynamic model</h4>
-      <p>Longitudinal model derived from the Graver (2005) 6-DOF formulation for buoyancy-driven gliders, with 9 states: inertial position, pitch angle and rate, two body-frame velocities, pitch-mass position and momentum, and ballast mass. It includes hydrodynamic added mass, Europa's gravity (1.315 m/s²) and the residual hull compressibility, and takes lift, drag and pitching moment from polynomial fits of the CFD results. Integrated in MATLAB with ode15s, with the energy of the pump, the pitch actuator and the electronics as extra states.</p>
+      <h4 data-es="Modelo dinámico">Dynamic model</h4>
+      <p data-es="Modelo longitudinal derivado de la formulación 6-DOF de Graver (2005) para planeadores propulsados por flotabilidad, con 9 estados: posición inercial, ángulo y velocidad de cabeceo, dos velocidades en ejes cuerpo, posición y cantidad de movimiento de la masa de cabeceo, y masa de lastre. Incluye la masa añadida hidrodinámica, la gravedad de Europa (1,315 m/s²) y la compresibilidad residual del casco, y toma la sustentación, la resistencia y el momento de cabeceo de ajustes polinómicos de los resultados de CFD. Integrado en MATLAB con ode15s, con la energía de la bomba, del actuador de cabeceo y de la electrónica como estados adicionales.">Longitudinal model derived from the Graver (2005) 6-DOF formulation for buoyancy-driven gliders, with 9 states: inertial position, pitch angle and rate, two body-frame velocities, pitch-mass position and momentum, and ballast mass. It includes hydrodynamic added mass, Europa's gravity (1.315 m/s²) and the residual hull compressibility, and takes lift, drag and pitching moment from polynomial fits of the CFD results. Integrated in MATLAB with ode15s, with the energy of the pump, the pitch actuator and the electronics as extra states.</p>
     </div>
 
     <div class="pp-sec">
       <h4>Control</h4>
-      <p>The positive Munk moment makes the bare airframe unstable in pitch (C<sub>mα</sub> = +0.197 /rad), so trim is held actively with a cascaded controller:</p>
+      <p data-es="El momento de Munk positivo hace que el casco sea inestable en cabeceo (C&lt;sub&gt;mα&lt;/sub&gt; = +0,197 /rad), así que el trimado se mantiene de forma activa con un controlador en cascada:">The positive Munk moment makes the bare airframe unstable in pitch (C<sub>mα</sub> = +0.197 /rad), so trim is held actively with a cascaded controller:</p>
       <ul>
-        <li>Phase logic: hysteretic state machine that switches between descent and ascent at 97 % of the target depth and near the surface.</li>
-        <li>Outer loop: proportional law from pitch error to desired mass position, K<sub>p,θ</sub> = 3.0 m/rad.</li>
-        <li>Inner loop: feedforward + PD on the mass position, K<sub>p</sub> = 10 N/m, K<sub>d</sub> = 18 N·s/m.</li>
-        <li>Buoyancy: first-order lag on the pump command (τ = 60 s) with flow-rate saturation.</li>
+        <li data-es="Lógica de fases: máquina de estados con histéresis que cambia entre descenso y ascenso al 97 % de la profundidad objetivo y cerca de la superficie.">Phase logic: hysteretic state machine that switches between descent and ascent at 97 % of the target depth and near the surface.</li>
+        <li data-es="Lazo exterior: ley proporcional del error de cabeceo a la posición deseada de la masa, K&lt;sub&gt;p,θ&lt;/sub&gt; = 3,0 m/rad.">Outer loop: proportional law from pitch error to desired mass position, K<sub>p,θ</sub> = 3.0 m/rad.</li>
+        <li data-es="Lazo interior: prealimentación + PD sobre la posición de la masa, K&lt;sub&gt;p&lt;/sub&gt; = 10 N/m, K&lt;sub&gt;d&lt;/sub&gt; = 18 N·s/m.">Inner loop: feedforward + PD on the mass position, K<sub>p</sub> = 10 N/m, K<sub>d</sub> = 18 N·s/m.</li>
+        <li data-es="Flotabilidad: retardo de primer orden sobre la orden de la bomba (τ = 60 s) con saturación de caudal.">Buoyancy: first-order lag on the pump command (τ = 60 s) with flow-rate saturation.</li>
       </ul>
-      <p style="margin-top:16px">The outer gain is sized from the CFD moment: the worst destabilising moment at trim (2.36 N·m) sets a minimum gain of 0.93 m/rad at full mass travel, so the adopted 3.0 m/rad gives a 3.2× margin.</p>
+      <p style="margin-top:16px" data-es="La ganancia exterior se dimensiona a partir del momento de CFD: el peor momento desestabilizador en el trimado (2,36 N·m) fija una ganancia mínima de 0,93 m/rad con el recorrido completo de la masa, así que los 3,0 m/rad adoptados dan un margen de 3,2×.">The outer gain is sized from the CFD moment: the worst destabilising moment at trim (2.36 N·m) sets a minimum gain of 0.93 m/rad at full mass travel, so the adopted 3.0 m/rad gives a 3.2× margin.</p>
       <div class="pp-figure">
         <div class="pp-figure-img paper">
           <svg class="loop" viewBox="0 0 760 250" role="img" aria-label="Cascaded pitch control loop: phase logic sets the pitch reference, the outer proportional loop gives the desired mass position, the inner PD loop drives the sliding mass, which moves the glider; pitch and mass position are fed back.">
             <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#63696E"/></marker></defs>
             <g font-family="IBM Plex Mono, monospace" font-size="11" fill="#15181B" text-anchor="middle">
-              <rect x="10" y="70" width="110" height="56" rx="0" fill="#FBFAF8" stroke="#15181B"/><text x="65" y="95">Phase logic</text><text x="65" y="111" fill="#63696E">depth → θref</text>
+              <rect x="10" y="70" width="110" height="56" rx="0" fill="#FBFAF8" stroke="#15181B"/><text x="65" y="95" data-es="Lógica de fases">Phase logic</text><text x="65" y="111" fill="#63696E" data-es="profundidad → θref">depth → θref</text>
               <circle cx="150" cy="98" r="11" fill="none" stroke="#63696E"/><text x="150" y="102">Σ</text>
-              <rect x="180" y="70" width="120" height="56" rx="0" fill="#FBFAF8" stroke="#15181B"/><text x="240" y="95">Outer loop</text><text x="240" y="111" fill="#63696E">θ → rP1,des</text>
+              <rect x="180" y="70" width="120" height="56" rx="0" fill="#FBFAF8" stroke="#15181B"/><text x="240" y="95" data-es="Lazo exterior">Outer loop</text><text x="240" y="111" fill="#63696E">θ → rP1,des</text>
               <circle cx="330" cy="98" r="11" fill="none" stroke="#63696E"/><text x="330" y="102">Σ</text>
-              <rect x="360" y="70" width="120" height="56" rx="0" fill="#FBFAF8" stroke="#15181B"/><text x="420" y="95">Inner loop</text><text x="420" y="111" fill="#63696E">FF + PD</text>
-              <rect x="510" y="70" width="100" height="56" rx="0" fill="#FBFAF8" stroke="#C67E12"/><text x="560" y="95">Pitch mass</text><text x="560" y="111" fill="#63696E">stepper</text>
-              <rect x="640" y="70" width="110" height="56" rx="0" fill="#FBFAF8" stroke="#C67E12"/><text x="695" y="95">Glider</text><text x="695" y="111" fill="#63696E">9-state model</text>
-              <rect x="640" y="170" width="110" height="50" rx="0" fill="#FBFAF8" stroke="#C67E12"/><text x="695" y="192">Buoyancy pump</text><text x="695" y="208" fill="#63696E">lag τ = 60 s</text>
-              <text x="140" y="190" fill="#63696E" text-anchor="start">±4 kg ballast command</text>
+              <rect x="360" y="70" width="120" height="56" rx="0" fill="#FBFAF8" stroke="#15181B"/><text x="420" y="95" data-es="Lazo interior">Inner loop</text><text x="420" y="111" fill="#63696E">FF + PD</text>
+              <rect x="510" y="70" width="100" height="56" rx="0" fill="#FBFAF8" stroke="#C67E12"/><text x="560" y="95" data-es="Masa de cabeceo">Pitch mass</text><text x="560" y="111" fill="#63696E" data-es="paso a paso">stepper</text>
+              <rect x="640" y="70" width="110" height="56" rx="0" fill="#FBFAF8" stroke="#C67E12"/><text x="695" y="95" data-es="Planeador">Glider</text><text x="695" y="111" fill="#63696E" data-es="modelo de 9 estados">9-state model</text>
+              <rect x="640" y="170" width="110" height="50" rx="0" fill="#FBFAF8" stroke="#C67E12"/><text x="695" y="192" data-es="Bomba de flotabilidad">Buoyancy pump</text><text x="695" y="208" fill="#63696E" data-es="retardo τ = 60 s">lag τ = 60 s</text>
+              <text x="140" y="190" fill="#63696E" text-anchor="start" data-es="orden de lastre ±4 kg">±4 kg ballast command</text>
             </g>
             <g stroke="#63696E" stroke-width="1.3" fill="none">
               <path d="M120 98H137" marker-end="url(#ar)"/><path d="M161 98H178" marker-end="url(#ar)"/>
@@ -111,72 +112,72 @@
               <path d="M695 170V128" marker-end="url(#ar)"/>
             </g>
             <g font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#C67E12">
-              <text x="160" y="24">pitch θ</text><text x="345" y="166">mass position rP1</text>
+              <text x="160" y="24" data-es="cabeceo θ">pitch θ</text><text x="345" y="166" data-es="posición de la masa rP1">mass position rP1</text>
             </g>
           </svg>
         </div>
-        <div class="pp-figure-cap"><b>FIG-03</b>Cascaded pitch control: phase logic, outer P loop on pitch, inner FF + PD loop on the sliding mass</div>
+        <div class="pp-figure-cap" data-es="&lt;b&gt;FIG-03&lt;/b&gt;Control de cabeceo en cascada: lógica de fases, lazo P exterior sobre el cabeceo y lazo interior FF + PD sobre la masa deslizante"><b>FIG-03</b>Cascaded pitch control: phase logic, outer P loop on pitch, inner FF + PD loop on the sliding mass</div>
       </div>
     </div>
 
     <div class="pp-sec">
-      <h4>Navigation</h4>
-      <p>Defined at concept level: the pressure sensor gives depth, the only absolute position reference under the ice; an IMU gives attitude and dead reckoning; an acoustic modem gives ranging and data transfer at the ice-water interface between dives.</p>
+      <h4 data-es="Navegación">Navigation</h4>
+      <p data-es="Definida a nivel de concepto: el sensor de presión da la profundidad, la única referencia absoluta de posición bajo el hielo; una IMU da la actitud y la navegación por estima; un módem acústico da medidas de distancia y transmisión de datos en la interfaz hielo-agua entre inmersiones.">Defined at concept level: the pressure sensor gives depth, the only absolute position reference under the ice; an IMU gives attitude and dead reckoning; an acoustic modem gives ranging and data transfer at the ice-water interface between dives.</p>
     </div>
 
     <div class="pp-sec">
-      <h4>Hydrodynamics (CFD)</h4>
-      <p>Geometry in Fusion 360 and RANS simulations in OpenFOAM (k-ω SST and Langtry-Menter transition) over a sweep of angles of attack, cross-checked with a panel method in XFLR5. The results give the lift, drag and pitching-moment fits used by the dynamic model, the maximum L/D of 4.84 and the negative static margin that the controller has to handle.</p>
+      <h4 data-es="Hidrodinámica (CFD)">Hydrodynamics (CFD)</h4>
+      <p data-es="Geometría en Fusion 360 y simulaciones RANS en OpenFOAM (k-ω SST y transición de Langtry-Menter) en un barrido de ángulos de ataque, contrastadas con un método de paneles en XFLR5. Los resultados dan los ajustes de sustentación, resistencia y momento de cabeceo que usa el modelo dinámico, la L/D máxima de 4,84 y el margen estático negativo que tiene que gestionar el controlador.">Geometry in Fusion 360 and RANS simulations in OpenFOAM (k-ω SST and Langtry-Menter transition) over a sweep of angles of attack, cross-checked with a panel method in XFLR5. The results give the lift, drag and pitching-moment fits used by the dynamic model, the maximum L/D of 4.84 and the negative static margin that the controller has to handle.</p>
     </div>
 
     <div class="pp-sec">
-      <h4>Results</h4>
+      <h4 data-es="Resultados">Results</h4>
       <ul>
-        <li>Pitch trim held at about ±5° in every dive despite the open-loop instability.</li>
-        <li>Trim glide at 0.43 m/s, 2.9° angle of attack and 57 mm/s vertical speed.</li>
-        <li>Full 6-dive mission to 100 km in 74.9 days, with over 1,000 km of horizontal range.</li>
-        <li>3,483 Wh used out of an 8,400 Wh battery: 63 % electronics, 37 % buoyancy pump, under 1 Wh for the pitch actuator.</li>
+        <li data-es="Trimado en cabeceo mantenido en torno a ±5° en todas las inmersiones pese a la inestabilidad en lazo abierto.">Pitch trim held at about ±5° in every dive despite the open-loop instability.</li>
+        <li data-es="Planeo trimado a 0,43 m/s, con 2,9° de ángulo de ataque y 57 mm/s de velocidad vertical.">Trim glide at 0.43 m/s, 2.9° angle of attack and 57 mm/s vertical speed.</li>
+        <li data-es="Misión completa de 6 inmersiones hasta 100 km en 74,9 días, con más de 1.000 km de alcance horizontal.">Full 6-dive mission to 100 km in 74.9 days, with over 1,000 km of horizontal range.</li>
+        <li data-es="3.483 Wh consumidos de una batería de 8.400 Wh: 63 % electrónica, 37 % bomba de flotabilidad y menos de 1 Wh para el actuador de cabeceo.">3,483 Wh used out of an 8,400 Wh battery: 63 % electronics, 37 % buoyancy pump, under 1 Wh for the pitch actuator.</li>
       </ul>
       <div class="pp-figure">
         <div class="pp-figure-img"><img src="assets/sephar-trajectory.png" alt="Glide trajectory, horizontal range against depth, for the six dive cycles" loading="lazy" /></div>
-        <div class="pp-figure-cap"><b>FIG-04</b>Simulated glide trajectory: horizontal range against depth for the six dives</div>
+        <div class="pp-figure-cap" data-es="&lt;b&gt;FIG-04&lt;/b&gt;Trayectoria de planeo simulada: alcance horizontal frente a profundidad en las seis inmersiones"><b>FIG-04</b>Simulated glide trajectory: horizontal range against depth for the six dives</div>
       </div>
     </div>
 
     <div class="pp-sec">
-      <h4>Optimised operational mission</h4>
-      <p>The six-dive profile above is a demonstration that the vehicle works across the whole water column. A real science campaign would stay deep: one descent to 80 km, ten loiter cycles in the 70–90 km band near the seafloor and one ascent to a recharge station, about 114 days with 82 of them inside the survey band.</p>
+      <h4 data-es="Misión operativa optimizada">Optimised operational mission</h4>
+      <p data-es="El perfil de seis inmersiones de arriba demuestra que el vehículo funciona en toda la columna de agua. Una campaña científica real se quedaría a gran profundidad: un descenso hasta 80 km, diez ciclos de permanencia en la franja de 70–90 km cerca del fondo y un ascenso hasta una estación de recarga, unos 114 días, 82 de ellos dentro de la franja de estudio.">The six-dive profile above is a demonstration that the vehicle works across the whole water column. A real science campaign would stay deep: one descent to 80 km, ten loiter cycles in the 70–90 km band near the seafloor and one ascent to a recharge station, about 114 days with 82 of them inside the survey band.</p>
       <ul>
-        <li>Without changes this mission needs 17.4 kWh, about twice the battery, so it is not feasible on one charge.</li>
-        <li>Pre-charging the oil pressure vessel to the equivalent of 50 km depth cuts the pump energy by 73 % and the total to 7.2 kWh, 86 % of the battery.</li>
-        <li>Matching the pre-charge to the loiter centre (80 km) cuts the pump energy by 86 %.</li>
-        <li>The same pre-charge penalises surface-returning dives, so this configuration only makes sense for long missions near the seafloor.</li>
+        <li data-es="Sin cambios, esta misión necesita 17,4 kWh, unas dos veces la batería, así que no es viable con una sola carga.">Without changes this mission needs 17.4 kWh, about twice the battery, so it is not feasible on one charge.</li>
+        <li data-es="Precargar el recipiente de aceite a la presión equivalente a 50 km de profundidad reduce la energía de la bomba un 73 % y el total a 7,2 kWh, el 86 % de la batería.">Pre-charging the oil pressure vessel to the equivalent of 50 km depth cuts the pump energy by 73 % and the total to 7.2 kWh, 86 % of the battery.</li>
+        <li data-es="Ajustar la precarga al centro de la franja de permanencia (80 km) reduce la energía de la bomba un 86 %.">Matching the pre-charge to the loiter centre (80 km) cuts the pump energy by 86 %.</li>
+        <li data-es="La misma precarga penaliza las inmersiones que vuelven a la superficie, así que esta configuración solo tiene sentido en misiones largas cerca del fondo.">The same pre-charge penalises surface-returning dives, so this configuration only makes sense for long missions near the seafloor.</li>
       </ul>
       <div class="pp-figure">
         <div class="pp-figure-img"><img src="assets/sephar-operational.png" alt="Operational deep-survey mission: depth and ballast mass over 114 days, with ten loiter cycles between 70 and 90 km" loading="lazy" /></div>
-        <div class="pp-figure-cap"><b>FIG-05</b>Operational deep-survey mission: depth and ballast command over 114 days</div>
+        <div class="pp-figure-cap" data-es="&lt;b&gt;FIG-05&lt;/b&gt;Misión operativa de estudio en profundidad: profundidad y orden de lastre a lo largo de 114 días"><b>FIG-05</b>Operational deep-survey mission: depth and ballast command over 114 days</div>
       </div>
     </div>
 
     <div class="pp-sec">
-      <h4>Limitations and next steps</h4>
-      <p>The simulation covers the longitudinal plane only. The roll mass and the rudder are sized but not simulated, and navigation is not modelled. Next steps: a 6-DOF model with roll and heading loops and current disturbances, and a GPS-denied navigation filter combining depth, inertial data and acoustic ranging.</p>
+      <h4 data-es="Limitaciones y próximos pasos">Limitations and next steps</h4>
+      <p data-es="La simulación cubre solo el plano longitudinal. La masa de alabeo y el timón están dimensionados pero no simulados, y la navegación no está modelada. Próximos pasos: un modelo 6-DOF con lazos de alabeo y rumbo y perturbaciones por corrientes, y un filtro de navegación sin GPS que combine profundidad, datos inerciales y medidas acústicas de distancia.">The simulation covers the longitudinal plane only. The roll mass and the rudder are sized but not simulated, and navigation is not modelled. Next steps: a 6-DOF model with roll and heading loops and current disturbances, and a GPS-denied navigation filter combining depth, inertial data and acoustic ranging.</p>
     </div>
   </div>
 
   <div class="pp-stack">
-    <span class="chip">MATLAB</span><span class="chip">Flight dynamics</span><span class="chip">Control design</span><span class="chip">OpenFOAM</span><span class="chip">XFLR5</span><span class="chip">Fusion 360</span>
+    <span class="chip">MATLAB</span><span class="chip" data-es="Dinámica de vuelo">Flight dynamics</span><span class="chip" data-es="Diseño de control">Control design</span><span class="chip">OpenFOAM</span><span class="chip">XFLR5</span><span class="chip">Fusion 360</span>
   </div>
 
   <div class="pp-actions">
     <a class="btn primary" href="SebastianAbelloTFG.pdf" target="_blank" rel="noopener">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg>Thesis (PDF, 118 pages)
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg><span data-es="TFG (PDF, 118 páginas)">Thesis (PDF, 118 pages)</span>
     </a>
   </div>
 
   <div class="pp-nav">
-    <a href="roadster-hop.html"><div class="dir">← Previous</div><div class="nm">Roadster Hop</div></a>
-    <a class="next" href="a400m-session-manager.html"><div class="dir">Next →</div><div class="nm">Simulator Session Manager</div></a>
+    <a href="roadster-hop.html"><div class="dir" data-es="← Anterior">← Previous</div><div class="nm">Roadster Hop</div></a>
+    <a class="next" href="a400m-session-manager.html"><div class="dir" data-es="Siguiente →">Next →</div><div class="nm" data-es="Gestor de sesiones del simulador">Simulator Session Manager</div></a>
   </div>
 </div>
 </main>
@@ -185,6 +186,6 @@
   <div class="wrap"><span>© 2026 Sebastián Abello</span><span>Madrid</span></div>
 </footer>
 
-<script src="app.js?v=15"></script>
+<script src="app.js?v=16"></script>
 </body>
 </html>

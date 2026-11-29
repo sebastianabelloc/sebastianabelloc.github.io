@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-title-es="Sebastián Abello · Ingeniero aeroespacial">
 <head>
 <meta charset="UTF-8" />
-<script>document.documentElement.classList.add('js')</script>
+<script>(function(d){d.classList.add('js');var t,l;try{t=localStorage.getItem('theme');l=localStorage.getItem('lang');}catch(e){}if(!t)t=(window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';if(!l)l=/^es\b/i.test(navigator.language||'')?'es':'en';d.setAttribute('data-theme',t);d.setAttribute('data-lang',l);d.lang=l;})(document.documentElement)</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Sebastián Abello · Aerospace Engineer</title>
 <meta name="description" content="Aerospace engineer in simulator test and integration on the Airbus A400M full-flight simulator. Projects in guidance, navigation and control, attitude dynamics and simulation." />
@@ -16,7 +16,7 @@
 <meta property="og:image" content="https://sebastianabelloc.github.io/assets/og-roadster.jpg" />
 <meta property="og:url" content="https://sebastianabelloc.github.io/" />
 <meta name="twitter:card" content="summary_large_image" />
-<link rel="stylesheet" href="style.css?v=15" />
+<link rel="stylesheet" href="style.css?v=16" />
 </head>
 <body>
 
@@ -25,11 +25,12 @@
     <a class="brand" href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="8.5"/><circle cx="18" cy="6" r="2" fill="#C67E12" stroke="none"/><path d="M3.5 15.5c4-1 9-4.5 13-9.5" stroke-dasharray="2 2"/></svg>Abello<b>GNC · SIM</b></a>
     <button class="menu-btn" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
     <nav>
-      <a href="#projects">Projects</a>
-      <a href="#about">About</a>
+      <a href="#projects" data-es="Proyectos">Projects</a>
+      <a href="#about" data-es="Perfil">About</a>
       <a href="cv.pdf" target="_blank" rel="noopener">CV</a>
-      <a href="#contact">Contact</a>
+      <a href="#contact" data-es="Contacto">Contact</a>
     </nav>
+    <div class="tools"><button class="tg lang-tg" type="button" aria-label="Español / English"><span data-l="es">ES</span><i>/</i><span data-l="en">EN</span></button><button class="tg theme-tg" type="button" aria-label="Light / dark theme"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6 6 6M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg></button></div>
   </div>
 </header>
 
@@ -37,37 +38,37 @@
 <section class="hero">
   <canvas id="traj"></canvas>
   <div class="wrap">
-    <span class="eyebrow">// Guidance, Navigation &amp; Control</span>
+    <span class="eyebrow" data-es="// Guiado, navegación y control">// Guidance, Navigation &amp; Control</span>
     <h1>Sebastián<br><span class="l2">Abello.</span></h1>
-    <p class="role">Aerospace engineer. Simulator <b>test &amp; integration</b> on the Airbus A400M, and <b>GNC and swarm simulation</b> at Svalin Industries.</p>
+    <p class="role" data-es="Ingeniero aeroespacial. &lt;b&gt;Pruebas e integración&lt;/b&gt; del simulador del Airbus A400M, y &lt;b&gt;GNC y simulación de enjambres&lt;/b&gt; en Svalin Industries.">Aerospace engineer. Simulator <b>test &amp; integration</b> on the Airbus A400M, and <b>GNC and swarm simulation</b> at Svalin Industries.</p>
     <div class="cta">
-      <a class="btn primary" href="#projects">Projects <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn primary" href="#projects"><span data-es="Proyectos">Projects</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
       <a class="btn" href="cv.pdf" target="_blank" rel="noopener">CV</a>
     </div>
     <div class="readout">
-      <div class="ro"><div class="k">Focus</div><div class="v">GNC · Attitude dynamics</div></div>
-      <div class="ro"><div class="k">Current</div><div class="v">A400M simulator · CT Ingenieros</div></div>
-      <div class="ro"><div class="k">Partner</div><div class="v">Svalin Industries</div></div>
-      <div class="ro"><div class="k">Based</div><div class="v">Madrid, Spain</div></div>
+      <div class="ro"><div class="k" data-es="Enfoque">Focus</div><div class="v" data-es="GNC · Dinámica de actitud">GNC · Attitude dynamics</div></div>
+      <div class="ro"><div class="k" data-es="Actual">Current</div><div class="v" data-es="Simulador A400M · CT Ingenieros">A400M simulator · CT Ingenieros</div></div>
+      <div class="ro"><div class="k" data-es="Socio">Partner</div><div class="v">Svalin Industries</div></div>
+      <div class="ro"><div class="k" data-es="Ubicación">Based</div><div class="v" data-es="Madrid, España">Madrid, Spain</div></div>
     </div>
   </div>
 </section>
 
 <section id="projects">
   <div class="wrap">
-    <div class="sec-head reveal"><span class="tag">01 / Projects</span><h2>Selected work</h2></div>
+    <div class="sec-head reveal"><span class="tag" data-es="01 / Proyectos">01 / Projects</span><h2 data-es="Proyectos destacados">Selected work</h2></div>
 
     <a class="log has-media reveal" href="orca.html">
       <div class="log-body">
-        <div class="log-h"><div><span class="idx">Svalin Industries · 2026</span><h3>ORCA: Drone Swarm Simulator</h3></div><span class="badge wip">In progress</span></div>
-        <p class="desc">Simulation environment for drone swarms. Physics core in Julia, mission director in Python and a 3D client in Unreal Engine.</p>
+        <div class="log-h"><div><span class="idx">Svalin Industries · 2026</span><h3 data-es="ORCA: simulador de enjambres de drones">ORCA: Drone Swarm Simulator</h3></div><span class="badge wip" data-es="En curso">In progress</span></div>
+        <p class="desc" data-es="Entorno de simulación para enjambres de drones. Núcleo físico en Julia, director de misión en Python y cliente 3D en Unreal Engine.">Simulation environment for drone swarms. Physics core in Julia, mission director in Python and a 3D client in Unreal Engine.</p>
         <div class="metrics">
-          <div class="m"><div class="v">6<span class="u"> DOF</span></div><div class="k">physics core</div></div>
-          <div class="m"><div class="v">2<span class="u"> %</span></div><div class="k">Dryden check</div></div>
-          <div class="m"><div class="v">61</div><div class="k">terrain tests</div></div>
+          <div class="m"><div class="v">6<span class="u"> DOF</span></div><div class="k" data-es="núcleo físico">physics core</div></div>
+          <div class="m"><div class="v">2<span class="u"> %</span></div><div class="k" data-es="validación Dryden">Dryden check</div></div>
+          <div class="m"><div class="v">61</div><div class="k" data-es="tests de terreno">terrain tests</div></div>
         </div>
         <div class="log-f"><div class="stack"><span class="chip">Julia</span><span class="chip">Python</span><span class="chip">pytest</span><span class="chip">WebSocket</span></div>
-          <span class="open-cue">Read more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+          <span class="open-cue"><span data-es="Ver más">Read more</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
       </div>
       <div class="log-media paper" aria-hidden="true">
         <svg viewBox="0 0 400 260" fill="none">
@@ -85,27 +86,27 @@
 
     <a class="log has-media reveal" href="roadster-hop.html">
       <div class="log-body">
-        <div class="log-h"><div><span class="idx">Personal project · 2026</span><h3>Roadster Hop: 6-DOF GNC Simulation</h3></div><span class="badge done">Complete</span></div>
-        <p class="desc">6-DOF simulation of the Tesla Roadster cold-gas hop: take-off, 360° roll, hover and soft landing.</p>
+        <div class="log-h"><div><span class="idx" data-es="Proyecto personal · 2026">Personal project · 2026</span><h3 data-es="Roadster Hop: simulación GNC 6-DOF">Roadster Hop: 6-DOF GNC Simulation</h3></div><span class="badge done" data-es="Terminado">Complete</span></div>
+        <p class="desc" data-es="Simulación 6-DOF del salto con gas frío del Tesla Roadster: despegue, tonel de 360°, vuelo estacionario y aterrizaje suave.">6-DOF simulation of the Tesla Roadster cold-gas hop: take-off, 360° roll, hover and soft landing.</p>
         <div class="metrics">
-          <div class="m"><div class="v">6<span class="u"> DOF</span></div><div class="k">rigid body</div></div>
-          <div class="m"><div class="v">360°</div><div class="k">barrel roll</div></div>
-          <div class="m"><div class="v">−0.6<span class="u"> m/s</span></div><div class="k">touchdown</div></div>
+          <div class="m"><div class="v">6<span class="u"> DOF</span></div><div class="k" data-es="sólido rígido">rigid body</div></div>
+          <div class="m"><div class="v">360°</div><div class="k" data-es="tonel">barrel roll</div></div>
+          <div class="m"><div class="v">−0.6<span class="u"> m/s</span></div><div class="k" data-es="aterrizaje">touchdown</div></div>
         </div>
-        <div class="log-f"><div class="stack"><span class="chip">Python</span><span class="chip">Quaternions</span><span class="chip">Control allocation</span><span class="chip">Blender</span></div>
-          <span class="open-cue">Read more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        <div class="log-f"><div class="stack"><span class="chip">Python</span><span class="chip" data-es="Cuaterniones">Quaternions</span><span class="chip" data-es="Asignación de control">Control allocation</span><span class="chip">Blender</span></div>
+          <span class="open-cue"><span data-es="Ver más">Read more</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
       </div>
       <div class="log-media"><video src="assets/roadster-card.mp4" poster="assets/roadster-hop-thumb.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Render of the simulated hop: take-off, barrel roll over the lineup of cars and landing"></video></div>
     </a>
 
     <a class="log has-media reveal" href="https://github.com/sebastianabelloc/openLodestar" target="_blank" rel="noopener">
       <div class="log-body">
-        <div class="log-h"><div><span class="idx">Open source · 2026</span><h3>openLodestar: Spacecraft Attitude Simulator</h3></div><span class="badge wip">In progress</span></div>
-        <p class="desc">Spacecraft attitude simulator in Python: quaternion dynamics, 3 reaction wheels and a PD controller.</p>
+        <div class="log-h"><div><span class="idx" data-es="Código abierto · 2026">Open source · 2026</span><h3 data-es="openLodestar: simulador de actitud de satélites">openLodestar: Spacecraft Attitude Simulator</h3></div><span class="badge wip" data-es="En curso">In progress</span></div>
+        <p class="desc" data-es="Simulador de actitud de satélites en Python: dinámica con cuaterniones, 3 ruedas de reacción y un controlador PD.">Spacecraft attitude simulator in Python: quaternion dynamics, 3 reaction wheels and a PD controller.</p>
         <div class="metrics">
-          <div class="m"><div class="v">49</div><div class="k">automated tests</div></div>
-          <div class="m"><div class="v">3</div><div class="k">releases</div></div>
-          <div class="m"><div class="v">3</div><div class="k">reaction wheels</div></div>
+          <div class="m"><div class="v">49</div><div class="k" data-es="tests automáticos">automated tests</div></div>
+          <div class="m"><div class="v">3</div><div class="k" data-es="versiones">releases</div></div>
+          <div class="m"><div class="v">3</div><div class="k" data-es="ruedas de reacción">reaction wheels</div></div>
         </div>
         <div class="log-f"><div class="stack"><span class="chip">Python</span><span class="chip">NumPy</span><span class="chip">pytest</span></div>
           <span class="open-cue">GitHub <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M17 7H8M17 7v9"/></svg></span></div>
@@ -115,52 +116,52 @@
 
     <a class="log has-media reveal" href="sephar.html">
       <div class="log-body">
-        <div class="log-h"><div><span class="idx">Thesis · 2025–26</span><h3>SEPHAR: Underwater Glider for Europa</h3></div><span class="badge done">Complete</span></div>
-        <p class="desc">Underwater glider for Europa's ocean, driven by buoyancy and moving internal masses. Full mission simulated in MATLAB.</p>
+        <div class="log-h"><div><span class="idx" data-es="TFG · 2025–26">Thesis · 2025–26</span><h3 data-es="SEPHAR: planeador submarino para Europa">SEPHAR: Underwater Glider for Europa</h3></div><span class="badge done" data-es="Terminado">Complete</span></div>
+        <p class="desc" data-es="Planeador submarino para el océano de Europa, propulsado por flotabilidad y masas internas móviles. Misión completa simulada en MATLAB.">Underwater glider for Europa's ocean, driven by buoyancy and moving internal masses. Full mission simulated in MATLAB.</p>
         <div class="metrics">
-          <div class="m"><div class="v">−8.9<span class="u"> %</span></div><div class="k">static margin</div></div>
-          <div class="m"><div class="v">3.2<span class="u">×</span></div><div class="k">gain margin</div></div>
-          <div class="m"><div class="v">100<span class="u"> km</span></div><div class="k">design depth</div></div>
+          <div class="m"><div class="v">−8.9<span class="u"> %</span></div><div class="k" data-es="margen estático">static margin</div></div>
+          <div class="m"><div class="v">3.2<span class="u">×</span></div><div class="k" data-es="margen de ganancia">gain margin</div></div>
+          <div class="m"><div class="v">100<span class="u"> km</span></div><div class="k" data-es="profundidad de diseño">design depth</div></div>
         </div>
-        <div class="log-f"><div class="stack"><span class="chip">MATLAB</span><span class="chip">Control design</span><span class="chip">OpenFOAM</span><span class="chip">Fusion 360</span></div>
-          <span class="open-cue">Read more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+        <div class="log-f"><div class="stack"><span class="chip">MATLAB</span><span class="chip" data-es="Diseño de control">Control design</span><span class="chip">OpenFOAM</span><span class="chip">Fusion 360</span></div>
+          <span class="open-cue"><span data-es="Ver más">Read more</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
       </div>
       <div class="log-media fit sephar"><img src="assets/sephar-exterior-dark.jpg" alt="SEPHAR underwater glider, exterior CAD render" loading="lazy" /></div>
     </a>
 
     <a class="log reveal" href="a400m-session-manager.html">
       <div class="log-body">
-        <div class="log-h"><div><span class="idx">Airbus A400M · CT Ingenieros</span><h3>Simulator Session Manager</h3></div><span class="badge int">Internal</span></div>
-        <p class="desc">Excel VBA tool for preparing A400M simulator sessions.</p>
+        <div class="log-h"><div><span class="idx">Airbus A400M · CT Ingenieros</span><h3 data-es="Gestor de sesiones del simulador">Simulator Session Manager</h3></div><span class="badge int" data-es="Interno">Internal</span></div>
+        <p class="desc" data-es="Herramienta en Excel VBA para preparar las sesiones del simulador del A400M.">Excel VBA tool for preparing A400M simulator sessions.</p>
         <div class="log-f"><div class="stack"><span class="chip">Excel</span><span class="chip">VBA</span></div>
-          <span class="open-cue">Read more <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+          <span class="open-cue"><span data-es="Ver más">Read more</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
       </div>
     </a>
 
     <div class="others reveal">
-      <h4>Other projects</h4>
-      <div class="orow"><span class="on">CubeSat with reaction wheel</span><span class="od">Real-time yaw pointing with an IMU and a reaction wheel.</span><span class="ot">SolidWorks · C++</span></div>
-      <div class="orow"><span class="on">Autonomous explorer rover</span><span class="od">Autonomous navigation with obstacle avoidance.</span><span class="ot">Python · C++</span></div>
+      <h4 data-es="Otros proyectos">Other projects</h4>
+      <div class="orow"><span class="on" data-es="CubeSat con rueda de reacción">CubeSat with reaction wheel</span><span class="od" data-es="Apuntamiento en guiñada en tiempo real con una IMU y una rueda de reacción.">Real-time yaw pointing with an IMU and a reaction wheel.</span><span class="ot">SolidWorks · C++</span></div>
+      <div class="orow"><span class="on" data-es="Rover explorador autónomo">Autonomous explorer rover</span><span class="od" data-es="Navegación autónoma con evitación de obstáculos.">Autonomous navigation with obstacle avoidance.</span><span class="ot">Python · C++</span></div>
     </div>
   </div>
 </section>
 
 <section id="about">
   <div class="wrap">
-    <div class="sec-head reveal"><span class="tag">02 / About</span><h2>Background</h2></div>
+    <div class="sec-head reveal"><span class="tag" data-es="02 / Perfil">02 / About</span><h2 data-es="Trayectoria">Background</h2></div>
     <div class="about-grid reveal">
       <div>
-        <p>Simulator Test &amp; Integration at <b>CT Ingenieros</b> on the Airbus A400M full-flight simulator in Getafe since March 2026. Partner at <b>Svalin Industries</b>, working on GNC and simulation for ORCA.</p>
-        <p>Final year of a BSc in Aerospace Engineering at Universidad Europea de Madrid. Certificates from CU Boulder in spacecraft dynamics and attitude control.</p>
+        <p data-es="Pruebas e integración del simulador de vuelo completo del Airbus A400M en &lt;b&gt;CT Ingenieros&lt;/b&gt;, en Getafe, desde marzo de 2026. Socio en &lt;b&gt;Svalin Industries&lt;/b&gt;, en GNC y simulación para ORCA.">Simulator Test &amp; Integration at <b>CT Ingenieros</b> on the Airbus A400M full-flight simulator in Getafe since March 2026. Partner at <b>Svalin Industries</b>, working on GNC and simulation for ORCA.</p>
+        <p data-es="Último curso del grado en Ingeniería Aeroespacial en la Universidad Europea de Madrid. Certificados de CU Boulder en dinámica de vehículos espaciales y control de actitud.">Final year of a BSc in Aerospace Engineering at Universidad Europea de Madrid. Certificates from CU Boulder in spacecraft dynamics and attitude control.</p>
       </div>
       <div class="sys">
-        <div class="sys-h">Details</div>
+        <div class="sys-h" data-es="Datos">Details</div>
         <dl>
-          <div class="row"><dt>Focus</dt><dd class="amber">GNC · Attitude dynamics</dd></div>
-          <div class="row"><dt>Programming</dt><dd>Python · Julia · C++ · MATLAB</dd></div>
-          <div class="row"><dt>Simulation</dt><dd>OpenFOAM · ANSYS · Simulink</dd></div>
-          <div class="row"><dt>Languages</dt><dd>Spanish · English (C1/C2) · Portuguese</dd></div>
-          <div class="row"><dt>Citizenship</dt><dd>Spanish (EU) · Colombian</dd></div>
+          <div class="row"><dt data-es="Enfoque">Focus</dt><dd class="amber" data-es="GNC · Dinámica de actitud">GNC · Attitude dynamics</dd></div>
+          <div class="row"><dt data-es="Programación">Programming</dt><dd>Python · Julia · C++ · MATLAB</dd></div>
+          <div class="row"><dt data-es="Simulación">Simulation</dt><dd>OpenFOAM · ANSYS · Simulink</dd></div>
+          <div class="row"><dt data-es="Idiomas">Languages</dt><dd data-es="Español · Inglés (C1/C2) · Portugués">Spanish · English (C1/C2) · Portuguese</dd></div>
+          <div class="row"><dt data-es="Nacionalidad">Citizenship</dt><dd data-es="Española (UE) · Colombiana">Spanish (EU) · Colombian</dd></div>
         </dl>
       </div>
     </div>
@@ -169,10 +170,10 @@
 
 <section id="contact">
   <div class="wrap">
-    <div class="sec-head reveal"><span class="tag">03 / Contact</span><h2>Get in touch</h2></div>
+    <div class="sec-head reveal"><span class="tag" data-es="03 / Contacto">03 / Contact</span><h2 data-es="Contacto">Get in touch</h2></div>
     <div class="contact reveal">
       <div class="links">
-        <a class="lrow" href="mailto:sebastian.abelloc@gmail.com"><span class="k">Email</span><span class="v">sebastian.abelloc@gmail.com →</span></a>
+        <a class="lrow" href="mailto:sebastian.abelloc@gmail.com"><span class="k" data-es="Correo">Email</span><span class="v">sebastian.abelloc@gmail.com →</span></a>
         <a class="lrow" href="https://www.linkedin.com/in/sebastian-abello-30a642265/" target="_blank" rel="noopener"><span class="k">LinkedIn</span><span class="v">/sebastian-abello →</span></a>
         <a class="lrow" href="https://github.com/sebastianabelloc" target="_blank" rel="noopener"><span class="k">GitHub</span><span class="v">/sebastianabelloc →</span></a>
         <a class="lrow" href="cv.pdf" target="_blank" rel="noopener"><span class="k">CV</span><span class="v">PDF →</span></a>
@@ -188,6 +189,6 @@
   </div>
 </footer>
 
-<script src="app.js?v=15"></script>
+<script src="app.js?v=16"></script>
 </body>
 </html>
